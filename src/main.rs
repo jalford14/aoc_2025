@@ -2,10 +2,7 @@ use clap::Parser;
 use std::process;
 
 mod day1;
-// Add more days as you create them:
-// mod day2;
-// mod day3;
-// etc.
+mod day2;
 
 #[derive(Parser, Debug)]
 #[command(name = "aoc_2025")]
@@ -37,8 +34,8 @@ fn main() {
         (1, 1) => day1::part1::solve(),
         (1, 2) => day1::part2::solve(),
         // Add more days as you implement them:
-        // (2, 1) => day2::part1::solve(),
-        // (2, 2) => day2::part2::solve(),
+        (2, 1) => day2::part1::solve(),
+        (2, 2) => day2::part2::solve(),
         _ => {
             eprintln!("Error: Day {} part {} not yet implemented", args.day, args.part);
             process::exit(1);
